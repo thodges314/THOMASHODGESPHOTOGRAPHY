@@ -1,0 +1,225 @@
+:root {
+  --light-grey: #d3d3d3;
+  --gunmetal: #818589;
+  --charcoal: #36454f;
+  --off-white: #faf9f6;
+  --steel: #71797e;
+  --iron: #444b51;
+  --titanium: #282d30;
+  --silver: #cccccc;
+  --blue-grey: #7393b3;
+  --highlight-blue: #4b56d2;
+  --dark-blue: #2e3c6f;
+  --inverse-background: #050609;
+  --inverse-text: #c9bab0;
+  --inverse-bubble: #333333;
+  --inverse-bubble-transparent: #333333aa;
+  --inverse-bubble-text: #d7d2cf;
+  --neon-blue: #2323ff;
+}
+
+@font-face {
+  font-family: 'Michroma';
+  src: url('../fonts/Michroma-Regular.ttf');
+}
+
+@font-face {
+  font-family: 'IBMPlexSans';
+  src: url('../fonts/IBMPlexSans-Regular.ttf');
+}
+
+html,
+body {
+  background-color: var(--inverse-background);
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+    url('../images//conor-luddy-IVaKksEZmZA-unsplash.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 10rem);
+  padding: 5rem;
+  @media only screen and (max-width: 1024px) {
+    min-height: calc(100vh - 8rem);
+    padding: 4rem;
+  }
+  @media only screen and (max-width: 768px) {
+    min-height: calc(100vh - 6rem);
+    padding: 3rem;
+  }
+  @media only screen and (max-width: 480px) {
+    min-height: calc(100vh - 4rem);
+    padding: 2rem;
+  }
+}
+
+main {
+  flex: 1;
+}
+
+.header {
+  font-family: 'Michroma', sans-serif;
+  font-size: 48px;
+  color: var(--inverse-text);
+  text-align: center;
+  flex-wrap: wrap;
+
+  @media only screen and (max-width: 1024px) {
+    font-size: 36px;
+  }
+
+  @media only screen and (max-width: 768px) {
+    font-size: 28px;
+  }
+
+  @media only screen and (max-width: 480px) {
+    font-size: 20px;
+  }
+}
+
+.header-secondary {
+  font-family: 'Michroma', sans-serif;
+  font-size: 28px;
+  color: var(--inverse-text);
+  text-align: center;
+  width: 100%;
+  flex-grow: 1;
+
+  &:first-child {
+    max-width: 45rem;
+    border-bottom: solid var(--blue-grey) 1px;
+    @media only screen and (max-width: 1024px) {
+      max-width: 22.5rem;
+    }
+    @media only screen and (max-width: 768px) {
+      max-width: 15rem;
+    }
+    @media only screen and (max-width: 480px) {
+      max-width: 12rem;
+    }
+  }
+
+  @media only screen and (max-width: 1024px) {
+    font-size: 20px;
+  }
+
+  @media only screen and (max-width: 768px) {
+    font-size: 16px;
+  }
+
+  @media only screen and (max-width: 480px) {
+    font-size: 12px;
+  }
+}
+
+.header-line {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+}
+
+.header-element {
+  margin: 0.1rem 0.5rem;
+}
+
+.disclaimer-text {
+  font-family: 'IBMPlexSans', sans-serif;
+  font-size: 16px;
+  color: var(--inverse-bubble-text);
+  line-height: 1.65em;
+  background-color: var(--inverse-bubble-transparent);
+  margin: 4rem auto;
+  padding: 3rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  border-radius: 3rem;
+  border: solid var(--blue-grey) 1px;
+  max-width: 1300px;
+
+  @media only screen and (max-width: 1024px) {
+    font-size: 14px;
+    margin: 3rem 0;
+    padding: 2rem;
+    border-radius: 2rem;
+  }
+
+  @media only screen and (max-width: 768px) {
+    font-size: 12px;
+    margin: 2rem 0;
+    padding: 1rem;
+    border-radius: 1rem;
+  }
+}
+
+.links {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  align-items: center;
+}
+
+.link-list {
+  display: flex;
+  font-family: 'IBMPlexSans', sans-serif;
+  font-size: 16px;
+  width: 45rem;
+  flex-direction: column;
+  @media only screen and (max-width: 1024px) {
+    width: 22.5rem;
+    font-size: 14px;
+  }
+  @media only screen and (max-width: 768px) {
+    width: 15rem;
+    font-size: 12px;
+  }
+  @media only screen and (max-width: 480px) {
+    width: 12rem;
+  }
+}
+
+.link-list a {
+  margin-bottom: 0.4rem;
+  text-decoration: none;
+  color: var(--inverse-text);
+  transition: color 0.3s ease;
+  &:hover {
+    color: var(--highlight-blue);
+  }
+  &:active {
+    color: var(--neon-blue);
+  }
+}
+
+footer {
+  margin-top: 3rem;
+  font-family: 'IBMPlexSans', sans-serif;
+  font-size: 14px;
+  text-align: center;
+  color: var(--inverse-text);
+  @media only screen and (max-width: 768px) {
+    font-size: 12px;
+  }
+  a {
+    margin-right: 1rem;
+    color: var(--inverse-text);
+    text-decoration: none;
+    transition: color 0.3s ease;
+    &:hover {
+      color: var(--highlight-blue);
+    }
+    &:active {
+      color: var(--neon-blue);
+    }
+  }
+  .email-link:after {
+    content: 'thomas@thomashodgesphotography.com';
+  }
+}
